@@ -1,0 +1,1186 @@
+year,continent,scenario,temp_c,anomaly_c
+1950,Africa,historical,24.238,0.085
+1950,Asia,historical,8.44,-0.052
+1950,Europe,historical,6.343,-0.055
+1950,North America,historical,2.742,0.063
+1950,South America,historical,22.064,-0.046
+1951,Africa,historical,24.455,0.302
+1951,Asia,historical,8.698,0.206
+1951,Europe,historical,6.64,0.242
+1951,North America,historical,3.373,0.694
+1951,South America,historical,22.401,0.291
+1952,Africa,historical,24.352,0.2
+1952,Asia,historical,8.922,0.43
+1952,Europe,historical,7.152,0.754
+1952,North America,historical,3.399,0.72
+1952,South America,historical,22.42,0.31
+1953,Africa,historical,24.059,-0.093
+1953,Asia,historical,8.986,0.494
+1953,Europe,historical,6.826,0.429
+1953,North America,historical,2.845,0.166
+1953,South America,historical,21.82,-0.29
+1954,Africa,historical,24.095,-0.057
+1954,Asia,historical,8.712,0.219
+1954,Europe,historical,6.531,0.134
+1954,North America,historical,2.654,-0.025
+1954,South America,historical,21.925,-0.185
+1955,Africa,historical,24.048,-0.105
+1955,Asia,historical,8.771,0.278
+1955,Europe,historical,6.882,0.484
+1955,North America,historical,3.435,0.756
+1955,South America,historical,22.224,0.114
+1956,Africa,historical,24.624,0.472
+1956,Asia,historical,8.182,-0.31
+1956,Europe,historical,5.802,-0.596
+1956,North America,historical,3.259,0.58
+1956,South America,historical,22.427,0.317
+1957,Africa,historical,24.385,0.233
+1957,Asia,historical,8.211,-0.282
+1957,Europe,historical,6.437,0.039
+1957,North America,historical,2.357,-0.322
+1957,South America,historical,22.312,0.202
+1958,Africa,historical,24.033,-0.12
+1958,Asia,historical,8.505,0.012
+1958,Europe,historical,6.067,-0.33
+1958,North America,historical,2.636,-0.043
+1958,South America,historical,22.244,0.134
+1959,Africa,historical,23.541,-0.611
+1959,Asia,historical,8.265,-0.227
+1959,Europe,historical,6.362,-0.036
+1959,North America,historical,2.452,-0.227
+1959,South America,historical,21.69,-0.42
+1960,Africa,historical,23.851,-0.302
+1960,Asia,historical,8.239,-0.254
+1960,Europe,historical,6.708,0.311
+1960,North America,historical,2.897,0.218
+1960,South America,historical,21.54,-0.57
+1961,Africa,historical,24.315,0.162
+1961,Asia,historical,8.661,0.168
+1961,Europe,historical,6.455,0.058
+1961,North America,historical,2.65,-0.029
+1961,South America,historical,21.95,-0.16
+1962,Africa,historical,23.928,-0.224
+1962,Asia,historical,8.835,0.343
+1962,Europe,historical,7.758,1.36
+1962,North America,historical,2.912,0.233
+1962,South America,historical,21.707,-0.403
+1963,Africa,historical,24.157,0.005
+1963,Asia,historical,8.724,0.231
+1963,Europe,historical,6.683,0.285
+1963,North America,historical,2.703,0.024
+1963,South America,historical,22.233,0.123
+1964,Africa,historical,24.2,0.048
+1964,Asia,historical,8.346,-0.146
+1964,Europe,historical,6.856,0.458
+1964,North America,historical,2.943,0.264
+1964,South America,historical,22.361,0.251
+1965,Africa,historical,23.977,-0.175
+1965,Asia,historical,7.748,-0.745
+1965,Europe,historical,5.161,-1.237
+1965,North America,historical,2.567,-0.112
+1965,South America,historical,21.979,-0.131
+1966,Africa,historical,24.011,-0.141
+1966,Asia,historical,8.363,-0.13
+1966,Europe,historical,5.64,-0.758
+1966,North America,historical,1.855,-0.824
+1966,South America,historical,21.968,-0.142
+1967,Africa,historical,24.028,-0.124
+1967,Asia,historical,8.215,-0.278
+1967,Europe,historical,6.025,-0.373
+1967,North America,historical,2.878,0.199
+1967,South America,historical,22.23,0.12
+1968,Africa,historical,23.997,-0.155
+1968,Asia,historical,8.49,-0.003
+1968,Europe,historical,6.032,-0.366
+1968,North America,historical,2.234,-0.445
+1968,South America,historical,22.084,-0.027
+1969,Africa,historical,23.968,-0.185
+1969,Asia,historical,8.746,0.253
+1969,Europe,historical,6.507,0.109
+1969,North America,historical,1.918,-0.761
+1969,South America,historical,22.053,-0.057
+1970,Africa,historical,23.849,-0.303
+1970,Asia,historical,8.531,0.039
+1970,Europe,historical,6.82,0.423
+1970,North America,historical,2.076,-0.603
+1970,South America,historical,21.776,-0.334
+1971,Africa,historical,23.921,-0.231
+1971,Asia,historical,8.011,-0.481
+1971,Europe,historical,5.736,-0.662
+1971,North America,historical,2.18,-0.499
+1971,South America,historical,21.805,-0.305
+1972,Africa,historical,24.281,0.128
+1972,Asia,historical,8.555,0.062
+1972,Europe,historical,6.774,0.377
+1972,North America,historical,2.533,-0.146
+1972,South America,historical,22.192,0.082
+1973,Africa,historical,24.445,0.292
+1973,Asia,historical,8.906,0.413
+1973,Europe,historical,6.602,0.204
+1973,North America,historical,3.01,0.331
+1973,South America,historical,22.559,0.449
+1974,Africa,historical,23.803,-0.35
+1974,Asia,historical,8.776,0.283
+1974,Europe,historical,6.9,0.502
+1974,North America,historical,2.603,-0.076
+1974,South America,historical,21.732,-0.378
+1975,Africa,historical,24.174,0.022
+1975,Asia,historical,8.573,0.08
+1975,Europe,historical,6.244,-0.153
+1975,North America,historical,2.043,-0.636
+1975,South America,historical,21.946,-0.164
+1976,Africa,historical,24.451,0.298
+1976,Asia,historical,8.31,-0.183
+1976,Europe,historical,6.258,-0.139
+1976,North America,historical,2.685,0.006
+1976,South America,historical,22.36,0.25
+1977,Africa,historical,24.682,0.53
+1977,Asia,historical,8.697,0.205
+1977,Europe,historical,6.004,-0.394
+1977,North America,historical,2.719,0.04
+1977,South America,historical,22.354,0.243
+1978,Africa,historical,24.757,0.604
+1978,Asia,historical,8.426,-0.066
+1978,Europe,historical,6.34,-0.058
+1978,North America,historical,3.051,0.372
+1978,South America,historical,22.596,0.486
+1979,Africa,historical,24.283,0.131
+1979,Asia,historical,8.024,-0.469
+1979,Europe,historical,5.969,-0.429
+1979,North America,historical,3.073,0.395
+1979,South America,historical,22.198,0.088
+1980,Africa,historical,23.901,-0.251
+1980,Asia,historical,8.35,-0.143
+1980,Europe,historical,5.758,-0.639
+1980,North America,historical,2.43,-0.249
+1980,South America,historical,22.214,0.104
+1981,Africa,historical,24.6,0.448
+1981,Asia,historical,8.643,0.15
+1981,Europe,historical,6.735,0.337
+1981,North America,historical,3.188,0.509
+1981,South America,historical,23.069,0.959
+1982,Africa,historical,24.543,0.391
+1982,Asia,historical,8.175,-0.317
+1982,Europe,historical,5.529,-0.868
+1982,North America,historical,3.122,0.443
+1982,South America,historical,22.628,0.517
+1983,Africa,historical,24.021,-0.132
+1983,Asia,historical,8.479,-0.014
+1983,Europe,historical,6.612,0.214
+1983,North America,historical,2.475,-0.204
+1983,South America,historical,22.194,0.083
+1984,Africa,historical,24.555,0.403
+1984,Asia,historical,8.411,-0.082
+1984,Europe,historical,5.368,-1.029
+1984,North America,historical,2.073,-0.606
+1984,South America,historical,22.645,0.535
+1985,Africa,historical,24.231,0.078
+1985,Asia,historical,8.049,-0.443
+1985,Europe,historical,5.983,-0.414
+1985,North America,historical,2.597,-0.082
+1985,South America,historical,22.534,0.424
+1986,Africa,historical,23.722,-0.431
+1986,Asia,historical,8.479,-0.014
+1986,Europe,historical,6.681,0.283
+1986,North America,historical,2.926,0.247
+1986,South America,historical,21.92,-0.19
+1987,Africa,historical,23.962,-0.19
+1987,Asia,historical,8.824,0.332
+1987,Europe,historical,7.097,0.699
+1987,North America,historical,3.164,0.485
+1987,South America,historical,21.814,-0.296
+1988,Africa,historical,24.408,0.256
+1988,Asia,historical,9.113,0.62
+1988,Europe,historical,7.562,1.164
+1988,North America,historical,3.348,0.669
+1988,South America,historical,22.586,0.476
+1989,Africa,historical,24.683,0.531
+1989,Asia,historical,9.055,0.562
+1989,Europe,historical,6.972,0.574
+1989,North America,historical,3.67,0.991
+1989,South America,historical,22.381,0.271
+1990,Africa,historical,24.356,0.204
+1990,Asia,historical,9.181,0.688
+1990,Europe,historical,7.454,1.056
+1990,North America,historical,3.131,0.452
+1990,South America,historical,22.314,0.204
+1991,Africa,historical,24.208,0.055
+1991,Asia,historical,8.812,0.32
+1991,Europe,historical,7.051,0.654
+1991,North America,historical,2.819,0.14
+1991,South America,historical,22.175,0.064
+1992,Africa,historical,24.48,0.327
+1992,Asia,historical,8.276,-0.217
+1992,Europe,historical,6.147,-0.251
+1992,North America,historical,2.924,0.245
+1992,South America,historical,22.528,0.418
+1993,Africa,historical,24.701,0.549
+1993,Asia,historical,8.738,0.245
+1993,Europe,historical,5.826,-0.572
+1993,North America,historical,3.189,0.51
+1993,South America,historical,22.687,0.577
+1994,Africa,historical,24.544,0.392
+1994,Asia,historical,8.819,0.327
+1994,Europe,historical,6.003,-0.395
+1994,North America,historical,3.471,0.792
+1994,South America,historical,22.358,0.248
+1995,Africa,historical,24.304,0.152
+1995,Asia,historical,8.896,0.403
+1995,Europe,historical,7.072,0.675
+1995,North America,historical,3.473,0.794
+1995,South America,historical,22.363,0.253
+1996,Africa,historical,24.686,0.534
+1996,Asia,historical,8.608,0.116
+1996,Europe,historical,6.073,-0.325
+1996,North America,historical,3.284,0.605
+1996,South America,historical,22.509,0.399
+1997,Africa,historical,24.673,0.521
+1997,Asia,historical,9.147,0.655
+1997,Europe,historical,6.625,0.228
+1997,North America,historical,3.821,1.142
+1997,South America,historical,22.39,0.28
+1998,Africa,historical,24.067,-0.086
+1998,Asia,historical,9.115,0.623
+1998,Europe,historical,7.18,0.783
+1998,North America,historical,3.166,0.487
+1998,South America,historical,22.41,0.3
+1999,Africa,historical,24.816,0.664
+1999,Asia,historical,8.918,0.425
+1999,Europe,historical,6.574,0.177
+1999,North America,historical,3.421,0.742
+1999,South America,historical,22.571,0.461
+2000,Africa,historical,24.987,0.835
+2000,Asia,historical,9.371,0.879
+2000,Europe,historical,8.021,1.624
+2000,North America,historical,3.172,0.493
+2000,South America,historical,22.689,0.579
+2001,Africa,historical,25.029,0.877
+2001,Asia,historical,9.745,1.253
+2001,Europe,historical,8.105,1.708
+2001,North America,historical,3.917,1.238
+2001,South America,historical,23.059,0.949
+2002,Africa,historical,25.028,0.876
+2002,Asia,historical,9.914,1.422
+2002,Europe,historical,8.652,2.254
+2002,North America,historical,4.639,1.96
+2002,South America,historical,22.903,0.793
+2003,Africa,historical,25.133,0.981
+2003,Asia,historical,9.695,1.203
+2003,Europe,historical,7.115,0.718
+2003,North America,historical,4.232,1.553
+2003,South America,historical,22.723,0.613
+2004,Africa,historical,25.023,0.87
+2004,Asia,historical,9.912,1.42
+2004,Europe,historical,6.998,0.6
+2004,North America,historical,3.86,1.181
+2004,South America,historical,22.622,0.512
+2005,Africa,historical,24.646,0.493
+2005,Asia,historical,9.749,1.257
+2005,Europe,historical,7.467,1.07
+2005,North America,historical,3.928,1.249
+2005,South America,historical,22.649,0.539
+2006,Africa,historical,24.909,0.756
+2006,Asia,historical,9.438,0.946
+2006,Europe,historical,7.497,1.1
+2006,North America,historical,3.954,1.275
+2006,South America,historical,22.597,0.487
+2007,Africa,historical,25.439,1.287
+2007,Asia,historical,9.812,1.32
+2007,Europe,historical,6.863,0.465
+2007,North America,historical,4.765,2.086
+2007,South America,historical,22.875,0.765
+2008,Africa,historical,25.077,0.925
+2008,Asia,historical,9.864,1.371
+2008,Europe,historical,7.473,1.075
+2008,North America,historical,4.616,1.937
+2008,South America,historical,22.998,0.888
+2009,Africa,historical,24.672,0.519
+2009,Asia,historical,10.149,1.656
+2009,Europe,historical,8.704,2.306
+2009,North America,historical,4.041,1.362
+2009,South America,historical,22.358,0.247
+2010,Africa,historical,24.963,0.81
+2010,Asia,historical,10.016,1.523
+2010,Europe,historical,7.622,1.224
+2010,North America,historical,4.369,1.69
+2010,South America,historical,22.632,0.522
+2011,Africa,historical,25.516,1.363
+2011,Asia,historical,10.336,1.843
+2011,Europe,historical,7.589,1.191
+2011,North America,historical,4.371,1.692
+2011,South America,historical,22.969,0.859
+2012,Africa,historical,25.405,1.252
+2012,Asia,historical,9.624,1.132
+2012,Europe,historical,7.615,1.217
+2012,North America,historical,5.112,2.433
+2012,South America,historical,23.139,1.029
+2013,Africa,historical,25.156,1.004
+2013,Asia,historical,9.59,1.097
+2013,Europe,historical,7.779,1.381
+2013,North America,historical,4.942,2.263
+2013,South America,historical,22.724,0.614
+2014,Africa,historical,24.874,0.721
+2014,Asia,historical,9.968,1.475
+2014,Europe,historical,8.53,2.132
+2014,North America,historical,4.887,2.208
+2014,South America,historical,22.815,0.705
+2015,Africa,ssp126,25.398,1.246
+2015,Asia,ssp126,10.528,2.036
+2015,Europe,ssp126,8.595,2.197
+2015,North America,ssp126,4.428,1.749
+2015,South America,ssp126,23.266,1.156
+2016,Africa,ssp126,25.695,1.543
+2016,Asia,ssp126,10.196,1.703
+2016,Europe,ssp126,7.98,1.582
+2016,North America,ssp126,5.401,2.722
+2016,South America,ssp126,23.353,1.243
+2017,Africa,ssp126,25.067,0.915
+2017,Asia,ssp126,10.474,1.981
+2017,Europe,ssp126,8.885,2.488
+2017,North America,ssp126,4.875,2.196
+2017,South America,ssp126,23.11,1.0
+2018,Africa,ssp126,26.052,1.9
+2018,Asia,ssp126,10.67,2.177
+2018,Europe,ssp126,8.614,2.216
+2018,North America,ssp126,5.064,2.385
+2018,South America,ssp126,23.917,1.807
+2019,Africa,ssp126,25.665,1.512
+2019,Asia,ssp126,10.3,1.807
+2019,Europe,ssp126,7.942,1.544
+2019,North America,ssp126,4.726,2.047
+2019,South America,ssp126,23.506,1.396
+2020,Africa,ssp126,25.484,1.332
+2020,Asia,ssp126,10.337,1.844
+2020,Europe,ssp126,7.659,1.261
+2020,North America,ssp126,4.93,2.251
+2020,South America,ssp126,23.029,0.919
+2021,Africa,ssp126,25.625,1.473
+2021,Asia,ssp126,10.367,1.874
+2021,Europe,ssp126,7.167,0.77
+2021,North America,ssp126,4.914,2.235
+2021,South America,ssp126,23.834,1.724
+2022,Africa,ssp126,26.024,1.872
+2022,Asia,ssp126,10.156,1.664
+2022,Europe,ssp126,8.308,1.91
+2022,North America,ssp126,5.336,2.657
+2022,South America,ssp126,24.22,2.11
+2023,Africa,ssp126,25.729,1.576
+2023,Asia,ssp126,10.402,1.91
+2023,Europe,ssp126,8.428,2.03
+2023,North America,ssp126,4.856,2.177
+2023,South America,ssp126,23.247,1.137
+2024,Africa,ssp126,25.98,1.827
+2024,Asia,ssp126,10.229,1.737
+2024,Europe,ssp126,8.567,2.169
+2024,North America,ssp126,5.1,2.421
+2024,South America,ssp126,23.755,1.645
+2025,Africa,ssp126,26.12,1.968
+2025,Asia,ssp126,10.551,2.058
+2025,Europe,ssp126,8.123,1.726
+2025,North America,ssp126,5.485,2.806
+2025,South America,ssp126,23.998,1.888
+2026,Africa,ssp126,25.641,1.488
+2026,Asia,ssp126,10.399,1.906
+2026,Europe,ssp126,8.09,1.693
+2026,North America,ssp126,5.081,2.402
+2026,South America,ssp126,23.364,1.254
+2027,Africa,ssp126,25.741,1.588
+2027,Asia,ssp126,10.534,2.041
+2027,Europe,ssp126,8.101,1.703
+2027,North America,ssp126,4.847,2.168
+2027,South America,ssp126,23.148,1.038
+2028,Africa,ssp126,26.042,1.889
+2028,Asia,ssp126,10.311,1.818
+2028,Europe,ssp126,7.507,1.109
+2028,North America,ssp126,4.904,2.225
+2028,South America,ssp126,23.443,1.333
+2029,Africa,ssp126,26.132,1.98
+2029,Asia,ssp126,10.113,1.62
+2029,Europe,ssp126,7.575,1.177
+2029,North America,ssp126,5.096,2.417
+2029,South America,ssp126,23.626,1.516
+2030,Africa,ssp126,26.188,2.036
+2030,Asia,ssp126,10.432,1.939
+2030,Europe,ssp126,8.762,2.365
+2030,North America,ssp126,5.823,3.144
+2030,South America,ssp126,23.862,1.752
+2031,Africa,ssp126,25.584,1.432
+2031,Asia,ssp126,10.508,2.016
+2031,Europe,ssp126,8.236,1.839
+2031,North America,ssp126,5.622,2.943
+2031,South America,ssp126,23.477,1.367
+2032,Africa,ssp126,25.894,1.742
+2032,Asia,ssp126,10.468,1.975
+2032,Europe,ssp126,8.652,2.254
+2032,North America,ssp126,5.459,2.78
+2032,South America,ssp126,23.584,1.473
+2033,Africa,ssp126,26.076,1.923
+2033,Asia,ssp126,10.508,2.016
+2033,Europe,ssp126,8.535,2.137
+2033,North America,ssp126,5.442,2.763
+2033,South America,ssp126,23.894,1.784
+2034,Africa,ssp126,26.464,2.312
+2034,Asia,ssp126,11.01,2.517
+2034,Europe,ssp126,9.298,2.901
+2034,North America,ssp126,5.633,2.954
+2034,South America,ssp126,24.26,2.15
+2035,Africa,ssp126,26.145,1.993
+2035,Asia,ssp126,11.141,2.648
+2035,Europe,ssp126,8.909,2.511
+2035,North America,ssp126,5.347,2.668
+2035,South America,ssp126,23.949,1.839
+2036,Africa,ssp126,26.375,2.222
+2036,Asia,ssp126,11.274,2.782
+2036,Europe,ssp126,9.538,3.141
+2036,North America,ssp126,5.288,2.609
+2036,South America,ssp126,24.515,2.405
+2037,Africa,ssp126,26.032,1.88
+2037,Asia,ssp126,10.845,2.352
+2037,Europe,ssp126,9.043,2.645
+2037,North America,ssp126,5.982,3.303
+2037,South America,ssp126,23.57,1.46
+2038,Africa,ssp126,26.299,2.147
+2038,Asia,ssp126,11.297,2.805
+2038,Europe,ssp126,9.709,3.311
+2038,North America,ssp126,6.364,3.685
+2038,South America,ssp126,24.112,2.002
+2039,Africa,ssp126,26.138,1.985
+2039,Asia,ssp126,11.61,3.117
+2039,Europe,ssp126,9.874,3.477
+2039,North America,ssp126,5.765,3.086
+2039,South America,ssp126,24.014,1.904
+2040,Africa,ssp126,26.305,2.152
+2040,Asia,ssp126,11.601,3.108
+2040,Europe,ssp126,10.351,3.954
+2040,North America,ssp126,5.635,2.956
+2040,South America,ssp126,24.277,2.167
+2041,Africa,ssp126,26.858,2.705
+2041,Asia,ssp126,10.831,2.338
+2041,Europe,ssp126,8.382,1.985
+2041,North America,ssp126,6.383,3.704
+2041,South America,ssp126,24.464,2.354
+2042,Africa,ssp126,26.139,1.987
+2042,Asia,ssp126,11.533,3.041
+2042,Europe,ssp126,9.719,3.322
+2042,North America,ssp126,5.558,2.879
+2042,South America,ssp126,23.856,1.746
+2043,Africa,ssp126,26.469,2.316
+2043,Asia,ssp126,10.649,2.157
+2043,Europe,ssp126,9.203,2.806
+2043,North America,ssp126,5.683,3.004
+2043,South America,ssp126,24.131,2.021
+2044,Africa,ssp126,26.772,2.62
+2044,Asia,ssp126,11.331,2.839
+2044,Europe,ssp126,9.32,2.922
+2044,North America,ssp126,6.236,3.557
+2044,South America,ssp126,24.338,2.228
+2045,Africa,ssp126,26.143,1.991
+2045,Asia,ssp126,10.968,2.475
+2045,Europe,ssp126,8.767,2.37
+2045,North America,ssp126,6.315,3.636
+2045,South America,ssp126,23.914,1.804
+2046,Africa,ssp126,26.755,2.602
+2046,Asia,ssp126,10.679,2.186
+2046,Europe,ssp126,8.951,2.553
+2046,North America,ssp126,6.68,4.001
+2046,South America,ssp126,23.99,1.88
+2047,Africa,ssp126,26.666,2.514
+2047,Asia,ssp126,10.598,2.105
+2047,Europe,ssp126,8.563,2.166
+2047,North America,ssp126,5.822,3.143
+2047,South America,ssp126,24.171,2.061
+2048,Africa,ssp126,26.281,2.129
+2048,Asia,ssp126,11.729,3.236
+2048,Europe,ssp126,10.112,3.714
+2048,North America,ssp126,6.056,3.377
+2048,South America,ssp126,24.498,2.388
+2049,Africa,ssp126,26.447,2.295
+2049,Asia,ssp126,11.35,2.857
+2049,Europe,ssp126,9.126,2.728
+2049,North America,ssp126,5.424,2.745
+2049,South America,ssp126,24.403,2.293
+2050,Africa,ssp126,26.451,2.298
+2050,Asia,ssp126,11.011,2.518
+2050,Europe,ssp126,8.788,2.39
+2050,North America,ssp126,6.286,3.607
+2050,South America,ssp126,24.449,2.339
+2051,Africa,ssp126,26.15,1.998
+2051,Asia,ssp126,11.049,2.556
+2051,Europe,ssp126,8.883,2.486
+2051,North America,ssp126,5.724,3.045
+2051,South America,ssp126,23.907,1.797
+2052,Africa,ssp126,26.735,2.583
+2052,Asia,ssp126,11.453,2.961
+2052,Europe,ssp126,9.646,3.248
+2052,North America,ssp126,5.971,3.292
+2052,South America,ssp126,24.806,2.696
+2053,Africa,ssp126,26.394,2.242
+2053,Asia,ssp126,11.107,2.615
+2053,Europe,ssp126,9.423,3.025
+2053,North America,ssp126,5.587,2.908
+2053,South America,ssp126,24.128,2.018
+2054,Africa,ssp126,26.638,2.486
+2054,Asia,ssp126,10.92,2.427
+2054,Europe,ssp126,8.076,1.678
+2054,North America,ssp126,5.972,3.293
+2054,South America,ssp126,24.358,2.247
+2055,Africa,ssp126,26.763,2.611
+2055,Asia,ssp126,11.163,2.671
+2055,Europe,ssp126,7.891,1.493
+2055,North America,ssp126,6.428,3.749
+2055,South America,ssp126,24.692,2.582
+2056,Africa,ssp126,26.136,1.983
+2056,Asia,ssp126,10.849,2.356
+2056,Europe,ssp126,8.737,2.339
+2056,North America,ssp126,6.311,3.632
+2056,South America,ssp126,23.998,1.887
+2057,Africa,ssp126,26.354,2.201
+2057,Asia,ssp126,11.559,3.066
+2057,Europe,ssp126,9.376,2.979
+2057,North America,ssp126,5.7,3.021
+2057,South America,ssp126,24.219,2.109
+2058,Africa,ssp126,27.067,2.914
+2058,Asia,ssp126,11.092,2.599
+2058,Europe,ssp126,8.358,1.961
+2058,North America,ssp126,6.007,3.328
+2058,South America,ssp126,24.561,2.451
+2059,Africa,ssp126,25.816,1.664
+2059,Asia,ssp126,11.074,2.582
+2059,Europe,ssp126,9.941,3.544
+2059,North America,ssp126,5.967,3.288
+2059,South America,ssp126,23.799,1.689
+2060,Africa,ssp126,26.493,2.34
+2060,Asia,ssp126,11.583,3.09
+2060,Europe,ssp126,8.311,1.913
+2060,North America,ssp126,6.031,3.352
+2060,South America,ssp126,24.404,2.294
+2061,Africa,ssp126,26.675,2.522
+2061,Asia,ssp126,11.094,2.602
+2061,Europe,ssp126,8.527,2.129
+2061,North America,ssp126,6.265,3.586
+2061,South America,ssp126,24.73,2.62
+2062,Africa,ssp126,26.248,2.096
+2062,Asia,ssp126,11.381,2.888
+2062,Europe,ssp126,8.866,2.469
+2062,North America,ssp126,6.052,3.373
+2062,South America,ssp126,24.126,2.016
+2063,Africa,ssp126,26.357,2.205
+2063,Asia,ssp126,11.247,2.755
+2063,Europe,ssp126,8.909,2.511
+2063,North America,ssp126,6.423,3.744
+2063,South America,ssp126,24.382,2.272
+2064,Africa,ssp126,26.707,2.554
+2064,Asia,ssp126,11.628,3.135
+2064,Europe,ssp126,9.277,2.88
+2064,North America,ssp126,6.513,3.834
+2064,South America,ssp126,24.704,2.594
+2065,Africa,ssp126,26.749,2.596
+2065,Asia,ssp126,11.054,2.561
+2065,Europe,ssp126,9.206,2.809
+2065,North America,ssp126,6.235,3.556
+2065,South America,ssp126,24.494,2.384
+2066,Africa,ssp126,26.04,1.888
+2066,Asia,ssp126,11.169,2.676
+2066,Europe,ssp126,9.523,3.125
+2066,North America,ssp126,5.984,3.305
+2066,South America,ssp126,24.186,2.076
+2067,Africa,ssp126,26.491,2.338
+2067,Asia,ssp126,11.432,2.94
+2067,Europe,ssp126,8.476,2.078
+2067,North America,ssp126,5.417,2.738
+2067,South America,ssp126,24.649,2.539
+2068,Africa,ssp126,26.59,2.437
+2068,Asia,ssp126,11.4,2.907
+2068,Europe,ssp126,8.657,2.26
+2068,North America,ssp126,6.299,3.62
+2068,South America,ssp126,24.807,2.697
+2069,Africa,ssp126,26.583,2.431
+2069,Asia,ssp126,11.543,3.051
+2069,Europe,ssp126,9.034,2.637
+2069,North America,ssp126,6.145,3.466
+2069,South America,ssp126,24.74,2.63
+2070,Africa,ssp126,26.077,1.925
+2070,Asia,ssp126,11.93,3.437
+2070,Europe,ssp126,9.816,3.418
+2070,North America,ssp126,6.369,3.69
+2070,South America,ssp126,24.211,2.101
+2071,Africa,ssp126,26.551,2.399
+2071,Asia,ssp126,11.403,2.911
+2071,Europe,ssp126,9.671,3.273
+2071,North America,ssp126,6.12,3.442
+2071,South America,ssp126,24.483,2.373
+2072,Africa,ssp126,26.608,2.456
+2072,Asia,ssp126,11.452,2.959
+2072,Europe,ssp126,9.517,3.12
+2072,North America,ssp126,6.649,3.97
+2072,South America,ssp126,24.381,2.271
+2073,Africa,ssp126,26.392,2.24
+2073,Asia,ssp126,11.263,2.77
+2073,Europe,ssp126,9.306,2.908
+2073,North America,ssp126,6.568,3.889
+2073,South America,ssp126,24.066,1.956
+2074,Africa,ssp126,26.572,2.42
+2074,Asia,ssp126,11.706,3.213
+2074,Europe,ssp126,9.936,3.538
+2074,North America,ssp126,5.635,2.956
+2074,South America,ssp126,24.652,2.541
+2075,Africa,ssp126,26.328,2.176
+2075,Asia,ssp126,10.811,2.319
+2075,Europe,ssp126,8.514,2.116
+2075,North America,ssp126,6.445,3.766
+2075,South America,ssp126,24.445,2.335
+2076,Africa,ssp126,26.557,2.405
+2076,Asia,ssp126,11.284,2.792
+2076,Europe,ssp126,8.952,2.554
+2076,North America,ssp126,5.097,2.418
+2076,South America,ssp126,24.467,2.357
+2077,Africa,ssp126,26.589,2.437
+2077,Asia,ssp126,11.218,2.726
+2077,Europe,ssp126,8.103,1.706
+2077,North America,ssp126,5.584,2.905
+2077,South America,ssp126,24.66,2.55
+2078,Africa,ssp126,25.725,1.573
+2078,Asia,ssp126,11.381,2.889
+2078,Europe,ssp126,8.705,2.308
+2078,North America,ssp126,5.692,3.013
+2078,South America,ssp126,23.81,1.699
+2079,Africa,ssp126,26.498,2.345
+2079,Asia,ssp126,10.953,2.46
+2079,Europe,ssp126,8.661,2.264
+2079,North America,ssp126,6.236,3.557
+2079,South America,ssp126,24.683,2.573
+2080,Africa,ssp126,26.778,2.626
+2080,Asia,ssp126,11.542,3.049
+2080,Europe,ssp126,7.861,1.463
+2080,North America,ssp126,5.914,3.235
+2080,South America,ssp126,24.905,2.795
+2081,Africa,ssp126,25.955,1.802
+2081,Asia,ssp126,10.989,2.497
+2081,Europe,ssp126,9.215,2.818
+2081,North America,ssp126,5.339,2.66
+2081,South America,ssp126,23.771,1.661
+2082,Africa,ssp126,26.508,2.356
+2082,Asia,ssp126,10.652,2.159
+2082,Europe,ssp126,8.767,2.369
+2082,North America,ssp126,6.4,3.722
+2082,South America,ssp126,23.991,1.881
+2083,Africa,ssp126,27.071,2.918
+2083,Asia,ssp126,11.65,3.158
+2083,Europe,ssp126,8.587,2.189
+2083,North America,ssp126,6.16,3.481
+2083,South America,ssp126,24.674,2.564
+2084,Africa,ssp126,26.878,2.726
+2084,Asia,ssp126,11.467,2.974
+2084,Europe,ssp126,8.883,2.485
+2084,North America,ssp126,5.969,3.291
+2084,South America,ssp126,24.745,2.635
+2085,Africa,ssp126,26.824,2.672
+2085,Asia,ssp126,11.728,3.235
+2085,Europe,ssp126,8.177,1.78
+2085,North America,ssp126,5.195,2.516
+2085,South America,ssp126,24.556,2.446
+2086,Africa,ssp126,26.973,2.821
+2086,Asia,ssp126,11.199,2.706
+2086,Europe,ssp126,9.089,2.691
+2086,North America,ssp126,6.302,3.623
+2086,South America,ssp126,25.03,2.92
+2087,Africa,ssp126,26.531,2.379
+2087,Asia,ssp126,10.757,2.264
+2087,Europe,ssp126,8.353,1.956
+2087,North America,ssp126,5.814,3.135
+2087,South America,ssp126,24.484,2.374
+2088,Africa,ssp126,26.698,2.546
+2088,Asia,ssp126,11.594,3.102
+2088,Europe,ssp126,9.094,2.696
+2088,North America,ssp126,6.302,3.623
+2088,South America,ssp126,24.45,2.34
+2089,Africa,ssp126,26.898,2.745
+2089,Asia,ssp126,11.551,3.058
+2089,Europe,ssp126,7.582,1.184
+2089,North America,ssp126,5.964,3.285
+2089,South America,ssp126,24.904,2.794
+2090,Africa,ssp126,26.317,2.164
+2090,Asia,ssp126,11.111,2.618
+2090,Europe,ssp126,9.404,3.006
+2090,North America,ssp126,5.837,3.158
+2090,South America,ssp126,24.615,2.505
+2091,Africa,ssp126,26.833,2.681
+2091,Asia,ssp126,11.014,2.522
+2091,Europe,ssp126,8.492,2.095
+2091,North America,ssp126,6.565,3.886
+2091,South America,ssp126,24.936,2.826
+2092,Africa,ssp126,26.601,2.449
+2092,Asia,ssp126,11.608,3.115
+2092,Europe,ssp126,9.662,3.264
+2092,North America,ssp126,6.142,3.463
+2092,South America,ssp126,24.599,2.489
+2093,Africa,ssp126,26.046,1.893
+2093,Asia,ssp126,11.243,2.751
+2093,Europe,ssp126,8.68,2.283
+2093,North America,ssp126,5.735,3.056
+2093,South America,ssp126,24.344,2.234
+2094,Africa,ssp126,26.297,2.144
+2094,Asia,ssp126,10.972,2.479
+2094,Europe,ssp126,9.087,2.69
+2094,North America,ssp126,6.146,3.467
+2094,South America,ssp126,24.588,2.478
+2095,Africa,ssp126,25.626,1.474
+2095,Asia,ssp126,11.062,2.57
+2095,Europe,ssp126,8.517,2.12
+2095,North America,ssp126,5.817,3.138
+2095,South America,ssp126,24.029,1.919
+2096,Africa,ssp126,26.494,2.342
+2096,Asia,ssp126,11.618,3.125
+2096,Europe,ssp126,8.808,2.411
+2096,North America,ssp126,6.32,3.641
+2096,South America,ssp126,24.685,2.575
+2097,Africa,ssp126,26.587,2.434
+2097,Asia,ssp126,10.833,2.34
+2097,Europe,ssp126,8.649,2.251
+2097,North America,ssp126,6.274,3.595
+2097,South America,ssp126,24.862,2.752
+2098,Africa,ssp126,26.079,1.926
+2098,Asia,ssp126,11.791,3.298
+2098,Europe,ssp126,9.513,3.115
+2098,North America,ssp126,6.276,3.597
+2098,South America,ssp126,24.276,2.166
+2099,Africa,ssp126,26.596,2.444
+2099,Asia,ssp126,11.415,2.923
+2099,Europe,ssp126,9.518,3.121
+2099,North America,ssp126,6.182,3.503
+2099,South America,ssp126,24.87,2.76
+2100,Africa,ssp126,26.442,2.29
+2100,Asia,ssp126,11.509,3.017
+2100,Europe,ssp126,9.57,3.172
+2100,North America,ssp126,6.07,3.391
+2100,South America,ssp126,24.343,2.233
+2015,Africa,ssp585,25.539,1.386
+2015,Asia,ssp585,10.726,2.234
+2015,Europe,ssp585,8.483,2.085
+2015,North America,ssp585,4.307,1.629
+2015,South America,ssp585,23.119,1.009
+2016,Africa,ssp585,25.651,1.499
+2016,Asia,ssp585,10.519,2.026
+2016,Europe,ssp585,8.35,1.952
+2016,North America,ssp585,4.163,1.484
+2016,South America,ssp585,23.711,1.601
+2017,Africa,ssp585,25.521,1.369
+2017,Asia,ssp585,10.056,1.564
+2017,Europe,ssp585,7.197,0.799
+2017,North America,ssp585,4.247,1.568
+2017,South America,ssp585,23.334,1.224
+2018,Africa,ssp585,25.506,1.354
+2018,Asia,ssp585,10.041,1.548
+2018,Europe,ssp585,7.73,1.333
+2018,North America,ssp585,4.385,1.706
+2018,South America,ssp585,23.192,1.081
+2019,Africa,ssp585,25.805,1.652
+2019,Asia,ssp585,9.937,1.444
+2019,Europe,ssp585,7.495,1.097
+2019,North America,ssp585,4.842,2.163
+2019,South America,ssp585,23.673,1.563
+2020,Africa,ssp585,25.605,1.453
+2020,Asia,ssp585,10.353,1.86
+2020,Europe,ssp585,7.726,1.328
+2020,North America,ssp585,4.567,1.888
+2020,South America,ssp585,23.606,1.496
+2021,Africa,ssp585,26.077,1.925
+2021,Asia,ssp585,10.187,1.695
+2021,Europe,ssp585,7.908,1.51
+2021,North America,ssp585,5.038,2.359
+2021,South America,ssp585,24.12,2.01
+2022,Africa,ssp585,25.723,1.571
+2022,Asia,ssp585,10.56,2.067
+2022,Europe,ssp585,8.683,2.286
+2022,North America,ssp585,4.457,1.778
+2022,South America,ssp585,23.524,1.414
+2023,Africa,ssp585,25.634,1.481
+2023,Asia,ssp585,10.309,1.817
+2023,Europe,ssp585,8.075,1.677
+2023,North America,ssp585,4.422,1.743
+2023,South America,ssp585,23.465,1.355
+2024,Africa,ssp585,25.736,1.583
+2024,Asia,ssp585,10.832,2.34
+2024,Europe,ssp585,9.377,2.98
+2024,North America,ssp585,4.949,2.27
+2024,South America,ssp585,23.47,1.36
+2025,Africa,ssp585,26.185,2.033
+2025,Asia,ssp585,11.204,2.711
+2025,Europe,ssp585,7.829,1.431
+2025,North America,ssp585,5.58,2.901
+2025,South America,ssp585,24.254,2.144
+2026,Africa,ssp585,26.103,1.95
+2026,Asia,ssp585,11.067,2.574
+2026,Europe,ssp585,7.947,1.549
+2026,North America,ssp585,5.1,2.421
+2026,South America,ssp585,23.743,1.633
+2027,Africa,ssp585,25.917,1.765
+2027,Asia,ssp585,11.15,2.658
+2027,Europe,ssp585,8.736,2.338
+2027,North America,ssp585,5.015,2.336
+2027,South America,ssp585,23.693,1.583
+2028,Africa,ssp585,26.553,2.4
+2028,Asia,ssp585,10.556,2.063
+2028,Europe,ssp585,7.622,1.225
+2028,North America,ssp585,5.532,2.853
+2028,South America,ssp585,23.926,1.816
+2029,Africa,ssp585,25.772,1.62
+2029,Asia,ssp585,10.79,2.298
+2029,Europe,ssp585,8.643,2.245
+2029,North America,ssp585,4.603,1.924
+2029,South America,ssp585,23.528,1.418
+2030,Africa,ssp585,25.782,1.63
+2030,Asia,ssp585,10.598,2.106
+2030,Europe,ssp585,9.098,2.7
+2030,North America,ssp585,4.945,2.266
+2030,South America,ssp585,23.517,1.406
+2031,Africa,ssp585,26.182,2.029
+2031,Asia,ssp585,10.753,2.26
+2031,Europe,ssp585,9.094,2.696
+2031,North America,ssp585,5.196,2.517
+2031,South America,ssp585,23.774,1.664
+2032,Africa,ssp585,25.986,1.834
+2032,Asia,ssp585,10.711,2.219
+2032,Europe,ssp585,8.466,2.069
+2032,North America,ssp585,5.626,2.947
+2032,South America,ssp585,23.977,1.867
+2033,Africa,ssp585,25.973,1.82
+2033,Asia,ssp585,11.093,2.601
+2033,Europe,ssp585,9.092,2.695
+2033,North America,ssp585,5.362,2.683
+2033,South America,ssp585,23.807,1.697
+2034,Africa,ssp585,25.98,1.828
+2034,Asia,ssp585,10.966,2.474
+2034,Europe,ssp585,8.745,2.347
+2034,North America,ssp585,5.179,2.5
+2034,South America,ssp585,24.176,2.066
+2035,Africa,ssp585,26.231,2.078
+2035,Asia,ssp585,11.082,2.589
+2035,Europe,ssp585,9.548,3.15
+2035,North America,ssp585,5.742,3.063
+2035,South America,ssp585,24.324,2.214
+2036,Africa,ssp585,26.523,2.371
+2036,Asia,ssp585,11.643,3.15
+2036,Europe,ssp585,8.897,2.499
+2036,North America,ssp585,5.931,3.252
+2036,South America,ssp585,24.512,2.402
+2037,Africa,ssp585,26.79,2.638
+2037,Asia,ssp585,11.584,3.092
+2037,Europe,ssp585,9.337,2.94
+2037,North America,ssp585,5.912,3.233
+2037,South America,ssp585,24.523,2.413
+2038,Africa,ssp585,25.989,1.836
+2038,Asia,ssp585,11.612,3.12
+2038,Europe,ssp585,9.81,3.413
+2038,North America,ssp585,6.158,3.479
+2038,South America,ssp585,23.694,1.584
+2039,Africa,ssp585,26.425,2.272
+2039,Asia,ssp585,11.311,2.818
+2039,Europe,ssp585,8.999,2.602
+2039,North America,ssp585,5.985,3.306
+2039,South America,ssp585,23.955,1.845
+2040,Africa,ssp585,26.364,2.212
+2040,Asia,ssp585,11.566,3.074
+2040,Europe,ssp585,10.071,3.673
+2040,North America,ssp585,5.919,3.24
+2040,South America,ssp585,24.132,2.022
+2041,Africa,ssp585,26.571,2.419
+2041,Asia,ssp585,11.876,3.384
+2041,Europe,ssp585,9.847,3.45
+2041,North America,ssp585,6.541,3.862
+2041,South America,ssp585,24.399,2.289
+2042,Africa,ssp585,27.093,2.941
+2042,Asia,ssp585,11.984,3.491
+2042,Europe,ssp585,9.094,2.696
+2042,North America,ssp585,6.69,4.011
+2042,South America,ssp585,25.194,3.084
+2043,Africa,ssp585,26.476,2.324
+2043,Asia,ssp585,11.699,3.207
+2043,Europe,ssp585,10.016,3.619
+2043,North America,ssp585,6.544,3.865
+2043,South America,ssp585,24.225,2.115
+2044,Africa,ssp585,26.648,2.495
+2044,Asia,ssp585,12.019,3.526
+2044,Europe,ssp585,9.885,3.487
+2044,North America,ssp585,6.751,4.072
+2044,South America,ssp585,24.012,1.902
+2045,Africa,ssp585,27.4,3.248
+2045,Asia,ssp585,11.851,3.358
+2045,Europe,ssp585,8.967,2.57
+2045,North America,ssp585,6.618,3.939
+2045,South America,ssp585,25.24,3.13
+2046,Africa,ssp585,27.008,2.855
+2046,Asia,ssp585,11.428,2.935
+2046,Europe,ssp585,9.468,3.07
+2046,North America,ssp585,6.58,3.901
+2046,South America,ssp585,24.468,2.358
+2047,Africa,ssp585,26.995,2.843
+2047,Asia,ssp585,11.999,3.506
+2047,Europe,ssp585,10.312,3.914
+2047,North America,ssp585,6.044,3.365
+2047,South America,ssp585,24.727,2.617
+2048,Africa,ssp585,27.363,3.211
+2048,Asia,ssp585,12.043,3.55
+2048,Europe,ssp585,10.014,3.616
+2048,North America,ssp585,6.996,4.317
+2048,South America,ssp585,24.956,2.846
+2049,Africa,ssp585,27.335,3.182
+2049,Asia,ssp585,12.137,3.644
+2049,Europe,ssp585,10.457,4.06
+2049,North America,ssp585,6.866,4.187
+2049,South America,ssp585,24.965,2.855
+2050,Africa,ssp585,27.028,2.875
+2050,Asia,ssp585,12.003,3.51
+2050,Europe,ssp585,10.203,3.806
+2050,North America,ssp585,6.893,4.214
+2050,South America,ssp585,24.627,2.517
+2051,Africa,ssp585,26.909,2.757
+2051,Asia,ssp585,12.262,3.769
+2051,Europe,ssp585,10.178,3.78
+2051,North America,ssp585,7.103,4.424
+2051,South America,ssp585,24.346,2.236
+2052,Africa,ssp585,27.068,2.915
+2052,Asia,ssp585,12.683,4.19
+2052,Europe,ssp585,10.565,4.167
+2052,North America,ssp585,7.137,4.458
+2052,South America,ssp585,24.772,2.662
+2053,Africa,ssp585,27.453,3.301
+2053,Asia,ssp585,12.329,3.836
+2053,Europe,ssp585,10.188,3.791
+2053,North America,ssp585,6.805,4.126
+2053,South America,ssp585,25.249,3.139
+2054,Africa,ssp585,27.699,3.546
+2054,Asia,ssp585,12.177,3.685
+2054,Europe,ssp585,9.331,2.934
+2054,North America,ssp585,7.208,4.529
+2054,South America,ssp585,25.275,3.165
+2055,Africa,ssp585,27.089,2.937
+2055,Asia,ssp585,13.131,4.639
+2055,Europe,ssp585,11.051,4.653
+2055,North America,ssp585,7.378,4.699
+2055,South America,ssp585,25.14,3.03
+2056,Africa,ssp585,27.979,3.826
+2056,Asia,ssp585,12.711,4.218
+2056,Europe,ssp585,10.878,4.481
+2056,North America,ssp585,7.594,4.915
+2056,South America,ssp585,25.679,3.569
+2057,Africa,ssp585,27.737,3.585
+2057,Asia,ssp585,12.564,4.071
+2057,Europe,ssp585,9.76,3.363
+2057,North America,ssp585,8.112,5.434
+2057,South America,ssp585,25.617,3.507
+2058,Africa,ssp585,27.082,2.929
+2058,Asia,ssp585,12.15,3.657
+2058,Europe,ssp585,10.366,3.969
+2058,North America,ssp585,7.473,4.794
+2058,South America,ssp585,24.743,2.633
+2059,Africa,ssp585,27.941,3.788
+2059,Asia,ssp585,12.123,3.63
+2059,Europe,ssp585,9.796,3.398
+2059,North America,ssp585,8.184,5.505
+2059,South America,ssp585,25.639,3.529
+2060,Africa,ssp585,28.119,3.966
+2060,Asia,ssp585,12.525,4.032
+2060,Europe,ssp585,9.648,3.25
+2060,North America,ssp585,8.487,5.808
+2060,South America,ssp585,25.86,3.75
+2061,Africa,ssp585,28.019,3.866
+2061,Asia,ssp585,12.746,4.254
+2061,Europe,ssp585,10.555,4.158
+2061,North America,ssp585,8.324,5.645
+2061,South America,ssp585,25.663,3.553
+2062,Africa,ssp585,28.183,4.031
+2062,Asia,ssp585,13.461,4.968
+2062,Europe,ssp585,11.463,5.066
+2062,North America,ssp585,7.623,4.944
+2062,South America,ssp585,25.874,3.764
+2063,Africa,ssp585,27.856,3.704
+2063,Asia,ssp585,13.589,5.097
+2063,Europe,ssp585,10.93,4.533
+2063,North America,ssp585,7.89,5.211
+2063,South America,ssp585,25.905,3.795
+2064,Africa,ssp585,28.088,3.936
+2064,Asia,ssp585,13.435,4.942
+2064,Europe,ssp585,10.655,4.257
+2064,North America,ssp585,7.685,5.006
+2064,South America,ssp585,25.904,3.794
+2065,Africa,ssp585,28.791,4.638
+2065,Asia,ssp585,13.369,4.877
+2065,Europe,ssp585,11.375,4.977
+2065,North America,ssp585,8.705,6.026
+2065,South America,ssp585,26.757,4.647
+2066,Africa,ssp585,28.071,3.919
+2066,Asia,ssp585,13.838,5.345
+2066,Europe,ssp585,11.401,5.004
+2066,North America,ssp585,8.384,5.705
+2066,South America,ssp585,26.047,3.937
+2067,Africa,ssp585,28.272,4.12
+2067,Asia,ssp585,13.583,5.091
+2067,Europe,ssp585,11.376,4.978
+2067,North America,ssp585,8.022,5.343
+2067,South America,ssp585,25.977,3.867
+2068,Africa,ssp585,28.805,4.653
+2068,Asia,ssp585,13.556,5.063
+2068,Europe,ssp585,11.124,4.727
+2068,North America,ssp585,8.706,6.027
+2068,South America,ssp585,26.259,4.149
+2069,Africa,ssp585,28.335,4.182
+2069,Asia,ssp585,13.87,5.378
+2069,Europe,ssp585,11.337,4.939
+2069,North America,ssp585,8.78,6.101
+2069,South America,ssp585,26.187,4.077
+2070,Africa,ssp585,28.96,4.808
+2070,Asia,ssp585,14.149,5.657
+2070,Europe,ssp585,11.637,5.239
+2070,North America,ssp585,8.423,5.744
+2070,South America,ssp585,26.651,4.541
+2071,Africa,ssp585,28.942,4.79
+2071,Asia,ssp585,14.349,5.856
+2071,Europe,ssp585,11.61,5.213
+2071,North America,ssp585,8.654,5.975
+2071,South America,ssp585,26.503,4.393
+2072,Africa,ssp585,29.185,5.033
+2072,Asia,ssp585,14.351,5.858
+2072,Europe,ssp585,11.657,5.259
+2072,North America,ssp585,9.392,6.713
+2072,South America,ssp585,27.024,4.914
+2073,Africa,ssp585,28.984,4.832
+2073,Asia,ssp585,14.411,5.918
+2073,Europe,ssp585,11.483,5.086
+2073,North America,ssp585,9.248,6.569
+2073,South America,ssp585,26.681,4.571
+2074,Africa,ssp585,28.972,4.82
+2074,Asia,ssp585,14.672,6.179
+2074,Europe,ssp585,12.115,5.717
+2074,North America,ssp585,9.489,6.81
+2074,South America,ssp585,26.781,4.671
+2075,Africa,ssp585,29.666,5.514
+2075,Asia,ssp585,14.457,5.964
+2075,Europe,ssp585,12.26,5.862
+2075,North America,ssp585,9.086,6.407
+2075,South America,ssp585,26.992,4.882
+2076,Africa,ssp585,29.389,5.236
+2076,Asia,ssp585,14.705,6.212
+2076,Europe,ssp585,12.554,6.156
+2076,North America,ssp585,9.434,6.755
+2076,South America,ssp585,27.031,4.921
+2077,Africa,ssp585,29.824,5.672
+2077,Asia,ssp585,14.563,6.071
+2077,Europe,ssp585,11.809,5.411
+2077,North America,ssp585,9.871,7.192
+2077,South America,ssp585,27.519,5.409
+2078,Africa,ssp585,29.104,4.952
+2078,Asia,ssp585,14.454,5.961
+2078,Europe,ssp585,11.931,5.533
+2078,North America,ssp585,9.169,6.49
+2078,South America,ssp585,26.939,4.829
+2079,Africa,ssp585,29.63,5.477
+2079,Asia,ssp585,14.462,5.97
+2079,Europe,ssp585,11.905,5.508
+2079,North America,ssp585,9.811,7.132
+2079,South America,ssp585,27.222,5.112
+2080,Africa,ssp585,29.597,5.444
+2080,Asia,ssp585,14.818,6.325
+2080,Europe,ssp585,12.451,6.054
+2080,North America,ssp585,10.234,7.555
+2080,South America,ssp585,27.1,4.99
+2081,Africa,ssp585,29.999,5.846
+2081,Asia,ssp585,14.984,6.492
+2081,Europe,ssp585,12.582,6.184
+2081,North America,ssp585,10.405,7.726
+2081,South America,ssp585,27.41,5.3
+2082,Africa,ssp585,29.352,5.2
+2082,Asia,ssp585,15.157,6.664
+2082,Europe,ssp585,13.029,6.632
+2082,North America,ssp585,10.503,7.824
+2082,South America,ssp585,26.513,4.403
+2083,Africa,ssp585,29.916,5.763
+2083,Asia,ssp585,14.951,6.459
+2083,Europe,ssp585,12.215,5.818
+2083,North America,ssp585,10.147,7.468
+2083,South America,ssp585,27.093,4.983
+2084,Africa,ssp585,30.306,6.153
+2084,Asia,ssp585,15.099,6.607
+2084,Europe,ssp585,12.712,6.314
+2084,North America,ssp585,10.378,7.699
+2084,South America,ssp585,27.754,5.644
+2085,Africa,ssp585,30.559,6.406
+2085,Asia,ssp585,15.628,7.135
+2085,Europe,ssp585,12.811,6.413
+2085,North America,ssp585,10.917,8.238
+2085,South America,ssp585,27.593,5.483
+2086,Africa,ssp585,30.347,6.195
+2086,Asia,ssp585,15.83,7.338
+2086,Europe,ssp585,13.43,7.033
+2086,North America,ssp585,10.327,7.648
+2086,South America,ssp585,27.748,5.638
+2087,Africa,ssp585,30.827,6.675
+2087,Asia,ssp585,15.501,7.008
+2087,Europe,ssp585,13.071,6.673
+2087,North America,ssp585,10.968,8.289
+2087,South America,ssp585,28.02,5.91
+2088,Africa,ssp585,30.621,6.469
+2088,Asia,ssp585,15.847,7.355
+2088,Europe,ssp585,12.543,6.145
+2088,North America,ssp585,10.077,7.398
+2088,South America,ssp585,27.691,5.581
+2089,Africa,ssp585,31.166,7.014
+2089,Asia,ssp585,15.99,7.498
+2089,Europe,ssp585,13.101,6.704
+2089,North America,ssp585,10.68,8.001
+2089,South America,ssp585,28.141,6.031
+2090,Africa,ssp585,30.39,6.238
+2090,Asia,ssp585,16.148,7.656
+2090,Europe,ssp585,13.328,6.931
+2090,North America,ssp585,11.04,8.361
+2090,South America,ssp585,27.787,5.677
+2091,Africa,ssp585,31.31,7.158
+2091,Asia,ssp585,16.087,7.594
+2091,Europe,ssp585,12.752,6.355
+2091,North America,ssp585,11.553,8.874
+2091,South America,ssp585,28.219,6.109
+2092,Africa,ssp585,30.734,6.581
+2092,Asia,ssp585,15.862,7.369
+2092,Europe,ssp585,13.789,7.391
+2092,North America,ssp585,11.574,8.895
+2092,South America,ssp585,28.473,6.363
+2093,Africa,ssp585,31.036,6.884
+2093,Asia,ssp585,16.287,7.794
+2093,Europe,ssp585,13.763,7.366
+2093,North America,ssp585,11.964,9.285
+2093,South America,ssp585,28.177,6.067
+2094,Africa,ssp585,31.249,7.097
+2094,Asia,ssp585,16.185,7.692
+2094,Europe,ssp585,14.839,8.441
+2094,North America,ssp585,11.212,8.533
+2094,South America,ssp585,28.264,6.154
+2095,Africa,ssp585,31.203,7.05
+2095,Asia,ssp585,16.482,7.989
+2095,Europe,ssp585,13.569,7.171
+2095,North America,ssp585,12.043,9.364
+2095,South America,ssp585,28.702,6.592
+2096,Africa,ssp585,31.706,7.554
+2096,Asia,ssp585,16.969,8.476
+2096,Europe,ssp585,14.494,8.097
+2096,North America,ssp585,11.951,9.272
+2096,South America,ssp585,29.113,7.003
+2097,Africa,ssp585,31.57,7.418
+2097,Asia,ssp585,16.561,8.069
+2097,Europe,ssp585,13.192,6.794
+2097,North America,ssp585,11.857,9.178
+2097,South America,ssp585,28.777,6.667
+2098,Africa,ssp585,31.43,7.278
+2098,Asia,ssp585,16.524,8.031
+2098,Europe,ssp585,13.669,7.271
+2098,North America,ssp585,12.306,9.627
+2098,South America,ssp585,28.509,6.399
+2099,Africa,ssp585,31.384,7.232
+2099,Asia,ssp585,16.91,8.417
+2099,Europe,ssp585,14.177,7.779
+2099,North America,ssp585,12.121,9.442
+2099,South America,ssp585,28.463,6.353
+2100,Africa,ssp585,31.571,7.419
+2100,Asia,ssp585,16.951,8.458
+2100,Europe,ssp585,14.665,8.267
+2100,North America,ssp585,12.412,9.733
+2100,South America,ssp585,28.675,6.565

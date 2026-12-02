@@ -1,4 +1,3 @@
-
 <!DOCTYPE html>
 <html lang="en">
 <head>
@@ -24,35 +23,92 @@
 </header>
 
 <section class="hero">
-  <h1>
-    Climate Change: Regional Temperature Trends
-    and Future Projections
+  <div class="eyebrow">CLIMATE CHANGE · FIVE CONTINENTS · 1950–2100</div>
+
+  <div class="home-picker" role="group" aria-label="Where do you live?">
+    <span class="home-label">Where do you live?</span>
+    <div id="homeButtons" class="home-buttons"></div>
+  </div>
+
+  <h1 id="hook">
+    By 2100, <span class="hook-place">North America</span> could be
+    <span class="hot hook-high">+9.2 °C</span> warmer than in 1951–1980.
+    Or <span class="cool hook-low">+3.5 °C</span>.
   </h1>
   <p class="subtitle">
-    Exploring historical warming patterns and future climate
-    projections across five continents.
+    The climate model doesn't decide which one happens. How much carbon
+    we emit does. Follow the story below to see why.
   </p>
+</section>
+
+<section class="story">
+  <div class="step-num">1</div>
+  <div class="step-body">
+    <h2>Every continent has already warmed</h2>
+    <p>
+      For decades the warming was hard to see. From 1950 to 1990, the
+      continents in our climate model barely moved: less than 0.1 °C per
+      decade, smaller than the normal ups and downs from one year to the next.
+      Then the trend took off. By 2005–2014, every continent was warmer than its
+      1951–1980 average, from <strong>+0.7 °C in South America</strong> to
+      <strong>+1.8 °C in North America</strong>.
+    </p>
+    <button class="story-link" data-view-scenario="ssp585" data-start="1950" data-end="2014" data-select="none">
+      Show 1950–2014 on the chart ↓
+    </button>
+  </div>
+</section>
+
+<section class="story">
+  <div class="step-num">2</div>
+  <div class="step-body">
+    <h2>But warming isn't shared equally, and the future splits in two</h2>
+    <p>
+      Northern continents warm first. From 1985 to 2014, North America warmed
+      about <strong>0.7 °C per decade</strong>, nearly three times South
+      America's 0.24.
+    </p>
+    <button class="story-link" data-view-scenario="ssp585" data-start="1985" data-end="2014" data-select="none">
+      Compare warming rates, 1985–2014 ↓
+    </button>
+    <p>
+      The bigger split is still ahead. With <strong>high emissions</strong>,
+      every continent keeps warming by about 0.8–1.0 °C per decade all the way
+      to 2100. With <strong>low emissions</strong>, warming stops climbing
+      around 2040 and stays roughly flat for the rest of the century.
+    </p>
+    <button class="story-link" data-view-scenario="compare" data-start="2040" data-end="2100" data-select="home">
+      See both futures for your continent, 2040–2100 ↓
+    </button>
+  </div>
 </section>
 
 <section class="dashboard">
 
   <div class="dash-top">
     <div>
-      <div class="eyebrow">EXPLORE THE DATA</div>
-      <h2 id="chartTitle">Temperature trends by continent</h2>
+      <div class="eyebrow">EXPLORE IT YOURSELF</div>
+      <h2 id="chartTitle">Warming by continent, 1950–2100</h2>
     </div>
 
     <div class="controls">
-      <div class="group" role="group" aria-label="Time period">
-        <button id="histBtn" class="active" aria-pressed="true">Historical</button>
-        <button id="futureBtn" aria-pressed="false">Future</button>
+      <div class="group" role="group" aria-label="Emissions scenario">
+        <button data-scenario="ssp585" class="active" aria-pressed="true">High emissions</button>
+        <button data-scenario="ssp126" aria-pressed="false">Low emissions</button>
+        <button data-scenario="compare" aria-pressed="false">Compare</button>
       </div>
+      <label class="toggle">
+        <input type="checkbox" id="smooth" checked>
+        Smooth (11-year average)
+      </label>
     </div>
   </div>
 
   <p class="note" id="chartNote">
-    Historical · 1950–2014 · Illustrative demo data
+    Loading CMIP6 data…
   </p>
+
+  <p class="callout" id="callout" aria-live="polite"></p>
 
   <div id="chart">
     <div class="tooltip" id="tooltip"></div>
@@ -60,85 +116,127 @@
 
   <div class="legend" id="legend"></div>
 
+  <div class="line-key" id="lineKey" style="display:none">
+    <span><svg width="28" height="8"><line x1="1" y1="4" x2="27" y2="4" stroke="currentColor" stroke-width="3"/></svg> High emissions (SSP5-8.5)</span>
+    <span><svg width="28" height="8"><line x1="1" y1="4" x2="27" y2="4" stroke="currentColor" stroke-width="3" stroke-dasharray="7,5"/></svg> Low emissions (SSP1-2.6)</span>
+    <span>Click a continent to compare it</span>
+  </div>
+
   <div class="range">
     <div class="range-top">
-      <div>Explore a time period</div>
-      <span id="rangeLabel">1950 – 2014</span>
+      <div>
+        Explore a time period
+        <span class="range-hint">Drag across the strip below to pick years; drag the window to move it.</span>
+      </div>
+      <div class="range-actions">
+        <span id="rangeLabel">1950 – 2100</span>
+        <label class="toggle">
+          <input type="checkbox" id="fitY">
+          Zoom y-axis to period
+        </label>
+        <button id="resetRange" class="reset">Show all years</button>
+      </div>
     </div>
 
-    <div class="sliders">
-      <label>
-        Start year
-        <input type="range" id="startYear">
-      </label>
+    <div id="overview" aria-label="Year range selector"></div>
 
-      <label>
-        End year
-        <input type="range" id="endYear">
-      </label>
+    <div class="rates">
+      <div class="rates-head">
+        <h3 id="ratesTitle">How fast did each continent warm?</h3>
+        <p class="rates-summary" id="ratesSummary"></p>
+      </div>
+      <div id="rates"></div>
+      <p class="rates-note">
+        Rate = straight-line trend through the yearly values in the selected period.
+        Periods shorter than 10 years are too noisy to compare, so the window is at least 10 years.
+      </p>
     </div>
   </div>
 
   <div class="disclosure">
-    <strong>Prototype data notice:</strong>
-    The curves currently use illustrative demo values to test
-    the chart and interactions. They are not actual CMIP6
-    model results or observed climate data.
+    <strong>About these numbers:</strong>
+    These are results from a single climate model
+    (CESM2-WACCM). Lines before 2015 are the model's simulation
+    of the past; after 2015 they follow two emissions scenarios.
+    High emissions (SSP5-8.5) is close to a worst case; low
+    emissions (SSP1-2.6) assumes rapid cuts. They show possible
+    paths, not predictions.
   </div>
 
 </section>
 
-<section class="writeup">
-  <h2>Our climate explorer</h2>
+<section class="story takeaway">
+  <div class="step-num">3</div>
+  <div class="step-body">
+    <h2>Therefore: most of the warming ahead is still a choice</h2>
+    <p>
+      By the 2090s, the gap between the two emissions paths is
+      <strong>4 to 6 °C on every continent</strong>. That gap is bigger than
+      the difference between the fastest- and slowest-warming continents, and
+      bigger than all the warming so far.
+    </p>
 
-  <p>
-    So far, we've built the first version of our climate
-    visualization website to compare temperature trends
-    across five continents.
-    We created an interactive line chart where users can
-    hover over the lines to see values for different years.
-    Users can also highlight a continent, adjust the year
-    range, and switch between historical and future views.
-    We've also worked on the website's design and are
-    currently using demo data while preparing the real
-    CMIP6 dataset.
-  </p>
+    <div class="gap-summary">
+      <div class="gap-head">
+        <span>Warming in the 2090s vs. 1951–1980</span>
+        <span class="gap-legend">
+          <i class="swatch low"></i> Low emissions
+          <i class="swatch high"></i> High emissions
+        </span>
+      </div>
+      <div id="gapRows"></div>
+    </div>
 
-  <p>
-    The biggest challenge will be turning the large CMIP6
-    files into accurate temperature data for each continent.
-    We need to calculate temperature anomalies using the
-    same baseline so the regions can be compared fairly.
-    Another challenge is keeping the chart easy to read
-    when multiple lines overlap, especially when users
-    explore different time periods.
-    We also want to make sure our future projections
-    are easy to understand without making them seem
-    like guaranteed predictions.
-  </p>
+    <div class="remember">
+      <div class="eyebrow">THE ONE THING TO REMEMBER</div>
+      <p id="takeaway">
+        Where you live shapes how much warming you get, but how much we emit
+        decides most of it. In this model, cutting emissions keeps every
+        continent below about +3.5 °C by 2100. High emissions push them to
+        +6.4 to +9.2 °C.
+      </p>
+      <p class="takeaway-home" id="takeawayHome"></p>
+    </div>
+
+    <p class="why">
+      <strong>Why this explorer shows it:</strong> a single global average hides
+      both halves of the story. Splitting the world by continent shows who warms
+      first. Putting both emissions paths on one timeline, with the gap shaded
+      and measured, shows that the biggest number here, the gap, is the part
+      people still control.
+    </p>
+  </div>
 </section>
 
 <section class="dataset">
   <h2>Dataset &amp; Methodology</h2>
 
   <p>
-    <strong>Planned dataset:</strong>
+    <strong>Dataset:</strong>
     CMIP6 (Coupled Model Intercomparison Project Phase 6),
-    CESM2-WACCM climate model.
-    Our project focuses on near-surface air temperature
-    (tas) across North America, South America, Europe,
+    CESM2-WACCM climate model, ensemble member r1i1p1f1.
+    We use monthly near-surface air temperature (tas)
+    across North America, South America, Europe,
     Africa, and Asia.
   </p>
 
   <p>
     <strong>Time periods:</strong>
-    Historical 1950–2014 and future 2020–2099
-    under the SSP5-8.5 scenario.
-    We plan to calculate temperature anomalies relative
-    to the 1951–1980 baseline.
-    Note: the CMIP6 historical experiment ends in 2014 and the
-    SSP experiments begin in 2015, so 2015–2019 is currently
-    not shown in either view.
+    Historical simulation 1950–2014, then 2015–2100 under
+    two scenarios: SSP1-2.6 (low emissions) and SSP5-8.5
+    (high emissions).
+    Each line shows a continent's annual temperature
+    anomaly: its yearly mean minus its own 1951–1980 average.
+  </p>
+
+  <p>
+    <strong>Method:</strong>
+    For each continent we average only land grid cells
+    (more than 50% land), weighting each cell by its area,
+    and then average the months into years.
+    Continent borders come from Natural Earth country outlines.
+    Russia is split at the Ural Mountains (60°E) between
+    Europe and Asia, and Greenland counts as North America.
   </p>
 
   <p>
@@ -147,8 +245,8 @@
        target="_blank" rel="noopener noreferrer">
       NOAA Public CMIP6 Dataset on Google Cloud
     </a>.
-    The real model data has not yet been integrated
-    into this initial prototype.
+    The processing script (<code>process_cmip6.py</code>)
+    is in our GitHub repository.
   </p>
 </section>
 

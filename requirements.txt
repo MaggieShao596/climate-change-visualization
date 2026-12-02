@@ -1,0 +1,8 @@
+xarray
+zarr>=3
+gcsfs
+cftime
+pandas
+numpy
+geopandas
+regionmask
